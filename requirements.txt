@@ -1,0 +1,7 @@
+# Local dev / notebook execution only.
+# All runtime deps are declared inside each pipeline's modal.Image.
+modal>=0.64.0
+Pillow>=10.4.0
+requests>=2.31.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
